@@ -14,3 +14,7 @@ chmod +x ./scripts/shell.sh
 # Git config
 chmod +x ./scripts/git.sh
 ./scripts/git.sh
+
+# Neovim config
+chmod +x ./scripts/nvim.sh
+./scripts/nvim.sh
